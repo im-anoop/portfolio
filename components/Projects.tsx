@@ -13,7 +13,6 @@ type Project = {
 
 const projects: Project[] = [
   {
-  {
     title: "Amgen Inc.",
     year: "2025",
     category: "SitecoreAI CMS",
