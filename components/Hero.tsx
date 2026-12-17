@@ -83,7 +83,7 @@ export default function Hero() {
             <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
             <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
             <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="ml-3 font-mono text-xs text-white/40">profile.ts</span>
+            <span className="ml-3 font-mono text-xs text-white/40">Agentic CX</span>
           </div>
           <pre className="overflow-x-auto p-6 font-mono text-sm leading-relaxed">
             <code>
