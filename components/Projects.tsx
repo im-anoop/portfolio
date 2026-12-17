@@ -13,24 +13,6 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Johnson & Johnson",
-    year: "2026",
-    category: "Headless CMS",
-    description:
-      "Headless CMS implementation using Contentstack with Salesforce Marketing Cloud and Aprimo DAM integrations for structured content and digital asset management.",
-    stack: [
-      "Contentstack",
-      ".NET SDK",
-      "SFMC",
-      "Aprimo DAM",
-      "JavaScript",
-      "TypeScript",
-      "REST APIs",
-      "GraphQL",
-      "Headless CMS",
-    ],
-    href: "https://www.jnj.com",
-  },
   {
     title: "Amgen Inc.",
     year: "2025",
